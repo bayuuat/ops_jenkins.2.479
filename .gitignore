@@ -1,0 +1,19 @@
+# Environment files
+.env
+*.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jenkins data (if local)
+jenkins_home/
+
+# Logs
+*.log
